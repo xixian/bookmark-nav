@@ -23,12 +23,7 @@ npx wrangler d1 migrations apply DB --local   # 须在 npm run dev 之前(dev se
 npm run dev                      # http://localhost:5173
 ```
 
-## 💰 请喝咖啡
 
-如果这个项目对你有帮助，欢迎赞助支持！
-
-
-☕ 感谢所有支持者！
 
 ## 许可证
 
