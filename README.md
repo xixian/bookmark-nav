@@ -12,7 +12,6 @@
 - [开发相关](./docs/development.md):技术栈、架构、目录结构、本地开发、代码规范
 - [命令速查](./docs/commands.md):npm / wrangler / drizzle / wxt 全部常用命令
 - [商店上架与打包](./docs/publishing.md):Chrome Web Store / Firefox AMO / WXT 自动发布
-- [已知限制与建议](./docs/limitations.md):限制清单、遗留建议、后续规划
 
 ## 快速开始
 
